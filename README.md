@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-Software engineer with <b>2+ years</b> of experience building backend services, web applications and AI systems
+Software engineer with experience building backend services, web applications and AI systems
 with Java (Spring Boot), Python and React.
 </p>
 
