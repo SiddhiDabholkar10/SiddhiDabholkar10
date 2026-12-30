@@ -4,7 +4,7 @@
 
 <p align="center">
 Software engineer with <b>2+ years</b> of experience building backend services, web applications and AI systems
-with Java, Python, C# and React.
+with Java (Spring Boot), Python and React.
 </p>
 
 - 🎓 MS in Computer Science from the University of Illinois Chicago
@@ -148,32 +148,76 @@ with Java, Python, C# and React.
 
 ## 🚀 Featured Projects
 
-### ⚖️ CaseQuery - Legal RAG Assistant
-A retrieval-augmented generation system that answers legal questions using
-hybrid FAISS and BM25 retrieval with grounded document context.
-
-**Tech:** Python, FAISS, BM25, Sentence Transformers, LLMs, Docker, AWS
-
----
-
-### 📚 PaperPilot AI - Multi-Agent Research Assistant
-A multi-agent RAG application that performs document retrieval, query
-reformulation, response generation, critique, and verification.
-
-**Tech:** React, FastAPI, LangGraph, Python, Vector Search
-
----
-
-### 🏡 Inn-Sight - Accommodation Booking Platform
-A full-stack MERN application featuring JWT authentication, protected routes,
-property management, image storage, and more than 15 RESTful APIs.
-
-**Tech:** MongoDB, Express.js, React, Node.js, JWT, AWS S3
-
----
-
-### 🩺 MedGuide - AI Medical Guidance Assistant
-A RAG-based application that retrieves relevant healthcare information and
-generates context-aware responses.
-
-**Tech:** Python, LangChain, Pinecone, Flask, Docker, AWS EC2
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SiddhiDabholkar10/PaperPilot">📚 PaperPilot AI</a></h3>
+      <p><b>Research answers, with citations</b></p>
+      <p>Six AI agents split up the question, search 800+ arXiv papers, judge the evidence and check the answer against its sources.</p>
+      <p>
+        <img height="22" src="https://img.shields.io/badge/Python-2A2340?style=flat-square&logo=python&logoColor=5AA7E0" alt="Python" />
+        <img height="22" src="https://img.shields.io/badge/LangGraph-2A2340?style=flat-square&logo=langgraph&logoColor=7FC8FF" alt="LangGraph" />
+        <img height="22" src="https://img.shields.io/badge/FastAPI-2A2340?style=flat-square&logo=fastapi&logoColor=14B8A6" alt="FastAPI" />
+        <img height="22" src="https://img.shields.io/badge/React-2A2340?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img height="22" src="https://img.shields.io/badge/Pinecone-2A2340?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHBhdGggc3Ryb2tlPScjRkZGRkZGJyBzdHJva2Utd2lkdGg9JzInIGZpbGw9JyNGRkZGRkYnIGQ9J002IDZsMTIgMy05IDEwWicgZmlsbC1vcGFjaXR5PScwJy8%2BPGcgZmlsbD0nI0ZGRkZGRic%2BPGNpcmNsZSBjeD0nNicgY3k9JzYnIHI9JzMuNScvPjxjaXJjbGUgY3g9JzE4JyBjeT0nOScgcj0nMy41Jy8%2BPGNpcmNsZSBjeD0nOScgY3k9JzE5JyByPSczLjUnLz48L2c%2BPC9zdmc%2B" alt="Pinecone" />
+        <img height="22" src="https://img.shields.io/badge/BM25-2A2340?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHBhdGggZmlsbD0nbm9uZScgc3Ryb2tlPScjNUNDNERCJyBzdHJva2Utd2lkdGg9JzIuNicgZD0nTTEwIDRhNiA2IDAgMSAwIDAgMTIgNiA2IDAgMCAwIDAtMTJaTTE0LjUgMTQuNSAyMSAyMScvPjwvc3ZnPg%3D%3D" alt="BM25" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SiddhiDabholkar10/SmartApplicationBot">📬 SmartApplicationBot</a></h3>
+      <p><b>A job tracker that updates itself</b></p>
+      <p>I log a job in one click with a Chrome extension. n8n workflows then read replies in Gmail with Gemini, update the status, and flag anything unclear for me to check.</p>
+      <p>
+        <img height="22" src="https://img.shields.io/badge/n8n-2A2340?style=flat-square&logo=n8n&logoColor=FF91AC" alt="n8n" />
+        <img height="22" src="https://img.shields.io/badge/Gemini-2A2340?style=flat-square&logo=googlegemini&logoColor=8E9BFF" alt="Gemini" />
+        <img height="22" src="https://img.shields.io/badge/JavaScript-2A2340?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+        <img height="22" src="https://img.shields.io/badge/Chrome%20Extension-2A2340?style=flat-square&logo=googlechrome&logoColor=6EA8FF" alt="Chrome Extension" />
+        <img height="22" src="https://img.shields.io/badge/Gmail%20API-2A2340?style=flat-square&logo=gmail&logoColor=EA6A5E" alt="Gmail API" />
+        <img height="22" src="https://img.shields.io/badge/Google%20Sheets-2A2340?style=flat-square&logo=googlesheets&logoColor=34A853" alt="Google Sheets" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SiddhiDabholkar10/caseQuery">⚖️ CaseQuery</a></h3>
+      <p><b>Answers from contracts and case law</b></p>
+      <p>Finds the right passages first, answers only from those, and lists the ones it used. If the documents don't cover it, it says so.</p>
+      <p>
+        <img height="22" src="https://img.shields.io/badge/Python-2A2340?style=flat-square&logo=python&logoColor=5AA7E0" alt="Python" />
+        <img height="22" src="https://img.shields.io/badge/FAISS-2A2340?style=flat-square&logo=meta&logoColor=4C9BFF" alt="FAISS" />
+        <img height="22" src="https://img.shields.io/badge/Sentence%20Transformers-2A2340?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Sentence Transformers" />
+        <img height="22" src="https://img.shields.io/badge/OpenRouter-2A2340?style=flat-square&logo=openrouter&logoColor=94A3B8" alt="OpenRouter" />
+        <img height="22" src="https://img.shields.io/badge/Docker-2A2340?style=flat-square&logo=docker&logoColor=4EA1F5" alt="Docker" />
+        <img height="22" src="https://img.shields.io/badge/AWS-2A2340?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHBhdGggZmlsbD0nI0ZGOTkwMCcgZD0nTTcgMTlhNSA1IDAgMCAxLS41LTEwQTYuNSA2LjUgMCAwIDEgMTkgMTAuNiA0LjMgNC4zIDAgMCAxIDE4LjUgMTlaJy8%2BPC9zdmc%2B" alt="AWS" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SiddhiDabholkar10/MedGuide-AI">🩺 MedGuide AI</a></h3>
+      <p><b>Looks it up before it answers</b></p>
+      <p>Answers health questions from a medical reference book instead of guessing. Packaged with Docker and deployed to AWS through GitHub Actions.</p>
+      <p>
+        <img height="22" src="https://img.shields.io/badge/Python-2A2340?style=flat-square&logo=python&logoColor=5AA7E0" alt="Python" />
+        <img height="22" src="https://img.shields.io/badge/Flask-2A2340?style=flat-square&logo=flask&logoColor=5CC4DB" alt="Flask" />
+        <img height="22" src="https://img.shields.io/badge/LangChain-2A2340?style=flat-square&logo=langchain&logoColor=7FC8FF" alt="LangChain" />
+        <img height="22" src="https://img.shields.io/badge/Pinecone-2A2340?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHBhdGggc3Ryb2tlPScjRkZGRkZGJyBzdHJva2Utd2lkdGg9JzInIGZpbGw9JyNGRkZGRkYnIGQ9J002IDZsMTIgMy05IDEwWicgZmlsbC1vcGFjaXR5PScwJy8%2BPGcgZmlsbD0nI0ZGRkZGRic%2BPGNpcmNsZSBjeD0nNicgY3k9JzYnIHI9JzMuNScvPjxjaXJjbGUgY3g9JzE4JyBjeT0nOScgcj0nMy41Jy8%2BPGNpcmNsZSBjeD0nOScgY3k9JzE5JyByPSczLjUnLz48L2c%2BPC9zdmc%2B" alt="Pinecone" />
+        <img height="22" src="https://img.shields.io/badge/Docker-2A2340?style=flat-square&logo=docker&logoColor=4EA1F5" alt="Docker" />
+        <img height="22" src="https://img.shields.io/badge/AWS-2A2340?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHBhdGggZmlsbD0nI0ZGOTkwMCcgZD0nTTcgMTlhNSA1IDAgMCAxLS41LTEwQTYuNSA2LjUgMCAwIDEgMTkgMTAuNiA0LjMgNC4zIDAgMCAxIDE4LjUgMTlaJy8%2BPC9zdmc%2B" alt="AWS" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h3><a href="https://github.com/SiddhiDabholkar10/InnSight">🏡 InnSight</a></h3>
+      <p><b>A place to list, browse and book stays</b></p>
+      <p>Hosts add places with photos, guests pick dates and book. Includes sign-in with JWT and photo storage on AWS S3.</p>
+      <p>
+        <img height="22" src="https://img.shields.io/badge/React-2A2340?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img height="22" src="https://img.shields.io/badge/Node.js-2A2340?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+        <img height="22" src="https://img.shields.io/badge/Express-2A2340?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express" />
+        <img height="22" src="https://img.shields.io/badge/MongoDB-2A2340?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+        <img height="22" src="https://img.shields.io/badge/Tailwind%20CSS-2A2340?style=flat-square&logo=tailwindcss&logoColor=22D3EE" alt="Tailwind CSS" />
+        <img height="22" src="https://img.shields.io/badge/AWS%20S3-2A2340?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc%2BPHBhdGggZmlsbD0nI0ZGOTkwMCcgZmlsbC1ydWxlPSdldmVub2RkJyBkPSdNMTIgMkM3IDIgMyAzLjYgMyA1LjV2MTNDMyAyMC40IDcgMjIgMTIgMjJzOS0xLjYgOS0zLjV2LTEzQzIxIDMuNiAxNyAyIDEyIDJabTAgNUM4IDcgNSA2IDUgNS41UzggNCAxMiA0czcgMSA3IDEuNVMxNiA3IDEyIDdaJy8%2BPC9zdmc%2B" alt="AWS S3" />
+      </p>
+    </td>
+  </tr>
+</table>
