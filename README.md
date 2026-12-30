@@ -1,8 +1,6 @@
-<h1 align="center">Hi, I'm Siddhi Dabholkar 👋</h1>
-
-<h3 align="center">
-Software Engineer | Backend • Full Stack • AI/RAG
-</h3>
+<p align="center">
+  <img width="100%" src="./header.svg" alt="Siddhi Dabholkar, Software Engineer. Skills: Java, Spring Boot, Python, React, RAG, AWS. MS in Computer Science from University of Illinois Chicago. Open to full-time roles." />
+</p>
 
 <p align="center">
 I build scalable web applications, backend services, and AI-powered systems using
@@ -81,11 +79,17 @@ Java - Spring Boot, Python, JavaScript.
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=plastic)
 ![Amazon Q](https://img.shields.io/badge/Amazon%20Q-FF9900?style=plastic&logo=amazonwebservices&logoColor=white)
 
-## 📊 GitHub Stats:
+## 📊 GitHub Engineering Activity
 
-![Siddhi's GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SiddhiDabholkar10&theme=tokyonight)
+<p align="center">
+  <img width="57%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SiddhiDabholkar10&theme=dracula&title_color=C8A2FF&text_color=E4D9F5&icon_color=C8A2FF&chart_color=C8A2FF&bg_color=1A1625&border_color=1A1625" alt="Siddhi Dabholkar's GitHub contribution timeline" />
+  <img width="41%" src="https://streak-stats.demolab.com?user=SiddhiDabholkar10&background=1A1625&ring=C8A2FF&fire=C8A2FF&currStreakNum=E4D9F5&sideNums=C8A2FF&currStreakLabel=C8A2FF&sideLabels=E4D9F5&dates=A897C4&stroke=4A3F63&hide_border=true&border_radius=10" alt="Siddhi Dabholkar's GitHub contribution streak" />
+</p>
 
-
+<p align="center">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=SiddhiDabholkar10&show_icons=true&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&hide=issues&hide_rank=true&card_width=495&line_height=29&title_color=C8A2FF&text_color=E4D9F5&icon_color=C8A2FF&ring_color=C8A2FF&bg_color=1A1625&hide_border=true&border_radius=10&number_format=long&custom_title=Engineering%20Contributions%20%26%20Collaboration&cache_seconds=86400" alt="Siddhi Dabholkar's GitHub engineering contributions and collaboration statistics" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=SiddhiDabholkar10&layout=compact&langs_count=8&hide=html,css,jupyter%20notebook&card_width=495&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&size_weight=0.5&count_weight=0.5&title_color=C8A2FF&text_color=E4D9F5&icon_color=C8A2FF&ring_color=C8A2FF&bg_color=1A1625&hide_border=true&border_radius=10&custom_title=Languages%20Across%20My%20Projects&cache_seconds=86400" alt="Programming languages across Siddhi Dabholkar's GitHub projects" />
+</p>
 
 ## 🚀 Featured Projects
 
